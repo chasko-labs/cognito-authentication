@@ -52,14 +52,15 @@ a draft if it is not open yet) and a `blocked` row in `STATUS.md`. the report ha
 
 then push. the next person or agent starts from that report
 
-## what you find but did not make
+## problems you find along the way
 
 a problem you find along the way (a stale worktree, a wrong default, a broken link, a missing note) is yours to
 handle, not the reader's. never end with a list of chores for someone else. for each one:
 
-- in scope and reversible: fix it in this change or a follow-up pull request the same session
-- yours but outside the task (a branch, worktree or file you created): clean it up and list it in `STATUS.md`
-- not yours, or it needs a destructive step: open an issue in the repo that owns it and link it in `STATUS.md`
+- you made it (a branch, worktree or file you created): clean it up and list it in `STATUS.md`
+- it is in the files this change already touches and the fix is reversible: fix it in this change
+- anything else, including work someone else made: open an issue in the repo that owns it, leave the work as it
+  is, and link the issue in `STATUS.md`
 
 a "not done" list in a pull request or a report names only parts of the task, each with its issue or its blocked
 report
@@ -71,8 +72,8 @@ the same in every repo, for people and agents:
 - critique the work, not the person. be direct and plain
 - own the result: report what failed, what you did about it and what is left, without blame
 - no harassment, insults or personal attacks, in any channel
-- respect other people's work: do not edit, move or delete what you did not make without asking its owner
-- report a conduct problem to the repository owner privately, through the owner's github profile
+- respect other people's work: follow "leave other work alone" above
+- report a conduct problem by opening an issue in this repo addressed to the repository owner
 
 ## commands for this repo
 
